@@ -11,7 +11,7 @@ repos:
     hooks:
       - id: debug-statements
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -34,7 +34,7 @@ repos:
     hooks:
       - id: yamlfmt
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: v10.5.0
+    rev: v10.7.0
     hooks:
       - id: cspell
         exclude: .vscode
