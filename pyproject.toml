@@ -63,22 +63,22 @@ test-cov.composite = ["pytest --cov src", "python -m coverage xml"]
 [dependency-groups]
 benchmark = [
     "pylev>=1.4.0",
-    "Levenshtein>=0.27.5",
-    "python-Levenshtein>=0.27.5",
+    "Levenshtein>=0.28.0",
+    "python-Levenshtein>=0.28.0",
     "editdistance>=0.8.1",
-    "typer>=0.29.3",
+    "typer>=0.30.1",
     "humanize>=4.17.0",
     "rich>=15.0.0",
 ]
 test = [
     "pytest>=9.2.0",
-    "coverage>=7.18.0",
+    "coverage>=7.18.1",
     "pytest-cov>=7.1.0",
     "psutil>=7.2.2",
 ]
 lint = [
-    "prek>=0.6.1",
-    "mypy>=2.4.1",
+    "prek>=0.6.2",
+    "mypy>=2.5.0",
 ]
 
 [tool.cibuildwheel]
